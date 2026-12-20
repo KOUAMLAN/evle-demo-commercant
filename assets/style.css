@@ -95,6 +95,18 @@ header {
 .devis {
 	background-color: var(--secondary-color);
 }
+header .btn.devis {
+	white-space: nowrap;
+}
+@media (max-width: 700px) {
+	header {
+		flex-wrap: wrap;
+		gap: 8px;
+	}
+	.logo {
+		width: 180px;
+	}
+}
 #banner {
 	display: flex;
 	flex-direction: column;
