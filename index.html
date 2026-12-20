@@ -1,203 +1,127 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Exemple de site vitrine pour un commerçant : présentation du commerce, produits, horaires, téléphone cliquable et demande de commande. Démonstration EVLE-Création.">
-  <title>Épicerie Loire à Nevers — exemple de site commerçant | EVLE-Création</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Print it ! - Impressions d'entreprise</title>
+    <link rel="stylesheet" href="./assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Slab:wght@400;900&display=swap" rel="stylesheet">
 </head>
 <body>
-  <a class="skip-link" href="#contenu">Aller au contenu</a>
-
-  <p class="bandeau-demo">
-    Exemple de site vitrine commerçant réalisé par EVLE-Création.
-    Ce n’est pas le site d’un client réel. Ce n’est pas une boutique catalogue.
-    <a href="https://evle-dev.fr/">Retour au site EVLE-Création</a>
-  </p>
-
-  <header class="entete">
-    <div class="entete__inner">
-      <a class="marque" href="#contenu">
-        <span class="marque__nom">Épicerie Loire</span>
-        <span class="marque__metier">Commerce · Nevers</span>
-      </a>
-      <a class="btn-appel" href="tel:+33746196409">
-        Appeler le 07 46 19 64 09
-      </a>
+<header class="container">
+    <h1>
+        <img class="logo" src="./assets/images/logo.png" alt="Print it ! Impressions d'entreprises" >
+    </h1>
+    <a class="btn devis" href="tel:+33746196409">07 46 19 64 09</a>
+</header>
+<main>
+    <div id="banner">
+        <img class="banner-img" src="./assets/images/slideshow/slide1.jpg" alt="Banner Print-it">
+        <img class="arrow arrow_left" src="./assets/images/arrow_left.png" alt="Flèche gauche">
+        <img class="arrow arrow_right" src="./assets/images/arrow_right.png" alt="Flèche droite">
+        <p id="banner-text">Impressions tous formats <span>en boutique et en ligne</span></p>
+        <div class="dots"></div>
     </div>
-  </header>
-
-  <main id="contenu">
-    <section class="hero" aria-labelledby="titre-principal">
-      <p class="hero__surtitre">Commerce de proximité</p>
-      <h1 id="titre-principal">Épicerie Loire, à Nevers</h1>
-      <p class="hero__texte">
-        Produits du quotidien, paniers et commande à retirer.
-        Consultez ce que le commerce propose, vérifiez les horaires, puis appelez ou envoyez une demande.
-      </p>
-      <dl class="hero__infos">
+    <section id="about-us" class="container">
         <div>
-          <dt>Commerce</dt>
-          <dd>Épicerie de proximité</dd>
+            <h2>Qui sommes-nous ?</h2>
+            <ul>
+                <li>Depuis près de 60 ans nous sommes un imprimeur familial spécialisé dans les besoins d’entreprises de petite et grande taille. Implantés à Rennes dans le quartier Bréquigny, nous accompagnons nos clients dans leurs projets d’impression.</li>
+                <li>De la création de vos fichiers à la livraison de vos imprimés, nous mettons tout notre savoir-faire à votre disposition afin de répondre au mieux à vos attentes.</li>
+            </ul>
         </div>
+        <aside>
+            <img src="./assets/images/colors.jpg" alt="palette multicolore">
+        </aside>
+    </section>
+    <section id="products" class="container">
         <div>
-          <dt>Ville</dt>
-          <dd>Nevers</dd>
+            <h2>Nos produits</h2>
+            <p>Grâce à nos nombreuses années d'expérience dans l'impression de produits évènementiels et supports de communication, nous ne cessons d'innover et de perfectionner nos services afin de satisfaire au mieux nos clients. Vous pourrez parcourir les différentes rubriques du site afin de découvrir notre large gamme de papiers et finitions, pour des produits aussi divers que les dépliants ou plaquettes promotionnelles, les brochures, les flyers, les goodies d’entreprises, les autocollants de toutes tailles... </p>
         </div>
+        <aside>
+            <img src="./assets/images/yellow-book.jpg" alt="Imprimeur avec un livre jaune dans les mains">
+        </aside>
+    </section>
+    <section id="question" class="bg-yellow">
+        <h2>Une question? Un devis?</h2>
+        <p>Appelez-nous au <a href="tel:+33746196409">07 46 19 64 09</a> ou faites une demande de devis ici :</p>
+        <a href="mailto:williams@evle-dev.fr?subject=Demande%20de%20devis" class="btn devis">Devis</a>
+    </section>
+    <section id="why-us" class="container">
+        <h2>Pourquoi faire appel à nous?</h2>
         <div>
-          <dt>Retrait</dt>
-          <dd>Commande à retirer sur place</dd>
+            <article>
+                <img src="./assets/images/proximity-icon.png" alt="Icone Proximité">
+                <h3>Proximité</h3>
+                <p>Facile d’accès, une équipe compétente et à l'écoute des clients vous attend pour tous vos besoins d'impression et en communication visuelle.</p>
+            </article>
+            <article>
+                <img src="./assets/images/quality-icon.png" alt="Icone Qualité">
+                <h3>Qualité</h3>
+                <p>Qu'il s'agisse de copies simples, de brochures, de cartes de visite ou de conception, nous vous garantissons toujours des résultats optimaux.</p>
+            </article>
+            <article>
+                <img src="./assets/images/speedy-icon.png" alt="Rapidité Qualité">
+                <h3>Rapidité</h3>
+                <p>Vous pouvez compter sur nous pour répondre à vos sollicitations en temps et en heure.</p>
+            </article>
         </div>
-      </dl>
-      <div class="hero__actions">
-        <a class="btn-appel btn-appel--large" href="tel:+33746196409">Appeler maintenant</a>
-        <a class="btn-secondaire" href="#demande">Demander une commande</a>
-      </div>
     </section>
-
-    <section class="section" id="commerce" aria-labelledby="titre-commerce">
-      <h2 id="titre-commerce">Le commerce</h2>
-      <p class="section__intro">
-        L’Épicerie Loire propose des produits du quotidien et des paniers, en centre-ville de Nevers.
-        Aucune adresse de rue n’est publiée sur cet exemple.
-        Pour venir, appelez : le commerce indique alors le chemin.
-      </p>
-      <ul class="cartes cartes--trois">
-        <li class="carte">
-          <h3>Sur place</h3>
-          <p>Le visiteur voit les produits, les horaires, et le moyen d’appeler ou de commander.</p>
-        </li>
-        <li class="carte">
-          <h3>Par téléphone</h3>
-          <p>Le numéro 07 46 19 64 09 reste visible en haut de page, sur téléphone comme sur ordinateur.</p>
-        </li>
-        <li class="carte">
-          <h3>Par formulaire</h3>
-          <p>Une demande de commande ou de renseignement peut être envoyée depuis le téléphone.</p>
-        </li>
-      </ul>
-    </section>
-
-    <section class="section section--fond" id="produits" aria-labelledby="titre-produits">
-      <h2 id="titre-produits">Produits et prestations</h2>
-      <p class="section__intro">Voici ce que cet exemple de commerce présente. Les prix sont ceux de la démonstration. Il n’y a pas de fiches catalogue ni de paiement en ligne.</p>
-      <ul class="cartes">
-        <li class="carte carte--produit">
-          <p class="carte__rayon">Épicerie</p>
-          <h3>Produits du quotidien</h3>
-          <p>Pain, épicerie sèche, boissons et produits frais selon l’arrivage.</p>
-        </li>
-        <li class="carte carte--produit">
-          <p class="carte__rayon">Paniers</p>
-          <h3>Panier découverte</h3>
-          <p>Assortiment de produits locaux, à commander puis à retirer.</p>
-          <p class="prix">18 €</p>
-        </li>
-        <li class="carte carte--produit">
-          <p class="carte__rayon">Paniers</p>
-          <h3>Panier semaine</h3>
-          <p>Sélection pour plusieurs repas, préparée après la demande.</p>
-          <p class="prix">28 €</p>
-        </li>
-        <li class="carte carte--produit">
-          <p class="carte__rayon">Service</p>
-          <h3>Commande à retirer</h3>
-          <p>Le client indique les produits souhaités. Le retrait se fait pendant les horaires d’ouverture.</p>
-        </li>
-      </ul>
-    </section>
-
-    <section class="section" id="horaires" aria-labelledby="titre-horaires">
-      <h2 id="titre-horaires">Horaires</h2>
-      <p class="section__intro">Horaires de cet exemple. Pour un jour férié, appelez.</p>
-      <ul class="horaires">
-        <li><span>Lundi</span><span>Fermé</span></li>
-        <li><span>Mardi au samedi</span><span>9h–19h</span></li>
-        <li><span>Dimanche</span><span>9h–12h30</span></li>
-      </ul>
-    </section>
-
-    <section class="section section--fond" id="venir" aria-labelledby="titre-venir">
-      <h2 id="titre-venir">Venir ou appeler</h2>
-      <p>
-        Le commerce se trouve à Nevers, en centre-ville.
-        Aucune adresse de rue n’est publiée sur cet exemple.
-        Pour venir, appelez le
-        <a href="tel:+33746196409">07 46 19 64 09</a>
-        ou envoyez une demande. Le commerce vous répond pour le retrait ou le renseignement.
-      </p>
-      <p>
-        Cet exemple ne propose pas de paiement en ligne.
-        La commande se prépare après l’appel ou le formulaire, puis se retire sur place.
-      </p>
-    </section>
-
-    <section class="section" id="demande" aria-labelledby="titre-demande">
-      <h2 id="titre-demande">Demande de commande ou de renseignement</h2>
-      <p class="section__intro">
-        Décrivez les produits souhaités. Vous pouvez aussi appeler directement le
-        <a href="tel:+33746196409">07 46 19 64 09</a>.
-      </p>
-
-      <form class="formulaire" id="formulaire-demande" novalidate>
-        <div class="champ">
-          <label for="nom">Nom</label>
-          <input id="nom" name="nom" type="text" autocomplete="name" required>
-          <p class="erreur" id="erreur-nom" hidden></p>
+    <section id="contact" class="bg-lightblue">
+        <div class="container">
+            <div>
+                <h2>Contact</h2>
+                <div>
+                    <h3>Par téléphone</h3>
+                    <ul>
+                        <li>Appelez-nous au <a href="tel:+33746196409">07 46 19 64 09</a></li>
+                        <li>Lun-Ven : 9h30-18h30</li>
+                        <li>Sam : 10h-13h et 14h-18h30</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Par e-mail</h3>
+                    <p>
+                        <a href="mailto:williams@evle-dev.fr" class="btn">Nous écrire</a>
+                    </p>
+                </div>
+                <div>
+                    <h3>Se rendre en boutique</h3>
+                    <p>5, rue Yves Noël,<br>
+                        35200 Rennes<br>
+                        <img class="inline-icon" src="./assets/images/metro.png" alt="metro"/> Clémenceau</p>
+                </div>
+            </div>
+            <div>
+                <img src="./assets/images/magnifying-glass.jpg" alt="Loupe avec palette bleue">
+            </div>
         </div>
-        <div class="champ">
-          <label for="telephone">Téléphone</label>
-          <input id="telephone" name="telephone" type="tel" autocomplete="tel" required>
-          <p class="erreur" id="erreur-telephone" hidden></p>
-        </div>
-        <div class="champ">
-          <label for="email">E-mail</label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
-          <p class="erreur" id="erreur-email" hidden></p>
-        </div>
-        <div class="champ">
-          <label for="type-demande">Demande</label>
-          <select id="type-demande" name="type" required>
-            <option value="">Choisir une demande</option>
-            <option>Commande à retirer</option>
-            <option>Renseignement</option>
-            <option>Demande de devis</option>
-          </select>
-          <p class="erreur" id="erreur-type" hidden></p>
-        </div>
-        <div class="champ">
-          <label for="message">Votre demande</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
-          <p class="erreur" id="erreur-message" hidden></p>
-        </div>
-        <button class="btn-appel btn-appel--large" type="submit">Envoyer la demande</button>
-        <p class="formulaire__note">
-          Sur cet exemple, la demande part vers EVLE-Création, pour montrer le fonctionnement du formulaire.
-        </p>
-        <p class="succes" id="message-succes" hidden>
-          Votre demande a été envoyée. Vous pouvez aussi appeler le 07 46 19 64 09.
-        </p>
-        <p class="erreur" id="message-envoi" hidden></p>
-      </form>
     </section>
-  </main>
-
-  <footer class="pied">
-    <p><strong>EVLE-Création</strong> — site vitrine à partir de 500 €</p>
-    <p>Mise en ligne après validation.</p>
-    <p>Boutique à partir de 1 200 € si un catalogue en ligne est nécessaire.</p>
-    <p>Téléphone : <a href="tel:+33746196409">07 46 19 64 09</a></p>
-    <p>E-mail : <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a></p>
-    <p><a href="https://evle-dev.fr/">https://evle-dev.fr</a></p>
-    <p class="pied__mention">Exemple de démonstration. Aucun avis client n’est affiché. Aucun paiement en ligne n’est proposé ici. Boutique, maintenance mensuelle, photos professionnelles et publicité payante ne sont pas inclus dans cette vitrine.</p>
-  </footer>
-
-  <a class="appel-fixe" href="tel:+33746196409">Appeler le 07 46 19 64 09</a>
-
-  <script src="./script.js"></script>
+</main>
+<footer>
+    <div>
+        <p class="footer-contact">Contact</p>
+        <ul>
+            <li>Appelez-nous au <a href="tel:+33746196409">07 46 19 64 09</a></li>
+            <li>Lun-Ven : 9h30-18h30</li>
+            <li>Sam : 10h-13h et 14h-18h30</li>
+        </ul>
+    </div>
+    <div>
+        <p>5, rue Yves Noël, 35200 Rennes<br>
+            <img src="./assets/images/metro.png" alt="metro"/> Clémenceau</p>
+    </div>
+    <div>
+        <a href="mailto:williams@evle-dev.fr" class="btn">Nous écrire</a>
+        <a href="mailto:williams@evle-dev.fr?subject=Demande%20de%20devis" class="btn devis">Devis</a>
+    </div>
+    <div>
+        <img class="footer-logo" src="./assets/images/logo.png" alt="Print it ! Impressions d'entreprises" >
+    </div>
+</footer>
+<script src="./assets/script.js"></script>
 </body>
 </html>
